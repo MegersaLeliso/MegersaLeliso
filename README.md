@@ -1,35 +1,30 @@
-# Hi, I'm Megersa Leliso
+# Megersa Leliso
 
-Computer Science student at Vassar College (Mathematics minor) in Poughkeepsie, NY. I build software end to end, from the server that talks to an external API to the interface someone actually uses, in Python, JavaScript/Node.js, Java, and Swift.
+Computer Science student (Mathematics minor) at Vassar College. Building full-stack and systems software with an emphasis on correctness and human-in-the-loop reliability.
 
-My largest project, Hiko, is a Python and Playwright application pipeline with **14 offline test suites** that run without network access. Its design rule is simple: the software never guesses. When an answer isn't backed by data the user has approved, the task goes to a human review queue. Each repository explains its own setup, features, and limitations.
+**Open to Summer 2027 software engineering internships**
 
-## Featured: Hiko
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-111827?style=flat-square)](https://megersaleliso.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square)](https://www.linkedin.com/in/megersa-leliso-a6a5923b4/)
+[![Email](https://img.shields.io/badge/Email-Contact-374151?style=flat-square)](mailto:megersa.s.leliso@gmail.com)
 
-[Explore the repository](https://github.com/MegersaLeliso/hiko)
+---
 
-A local, human-in-the-loop internship application pipeline for college students, built with Python, Playwright, FastAPI, htmx, and SQLite. Hiko finds new listings, filters out roles the student isn't eligible for, builds a tailored one-page résumé for each application, fills forms on common applicant-tracking systems, and tracks outcomes from email.
+## Stack
+`Python` `TypeScript` `JavaScript` `Node.js` `FastAPI` `Java` `Swift` `PostgreSQL` `SQLite` `Playwright`
 
-- **Four discovery sources**, deduplicated and ranked: intern-list, SimplifyJobs, Underclassmen Opportunities, and public Greenhouse / Lever / Ashby / SmartRecruiters boards from the Shelf company registry.
-- **Eligibility filter that quotes its evidence**: every rejection cites the sentence from the job description that caused it (class year, citizenship, sponsorship, season).
-- **Needs Me queue**: visa, work-authorization, and unanswered questions are never guessed; they wait for the student with the exact blocking question.
-- **Verified résumés**: the tailor only selects and reorders approved bullets and never writes new claims. A résumé that fails verification is not uploaded.
-- Form engine for Greenhouse, Lever, Ashby, Workday, iCIMS, UKG, Oracle Recruiting Cloud, SuccessFactors, and generic multi-page portals, with a dry-run mode and a daily cap for live submissions.
+## Featured: [Hiko](https://github.com/MegersaLeliso/hiko)
+Local, human-in-the-loop internship application pipeline (Python, Playwright, FastAPI, SQLite). Designed not to guess answers—blocking questions go to review, and the suite includes 14 offline tests.
 
-## More projects
+## Selected Work
+| Project | Summary | Link |
+| :--- | :--- | :--- |
+| **Smart Weather** | Node/Express and PostgreSQL dashboard with Three.js/Blender and MapLibre views | [Repository](https://github.com/MegersaLeliso/Smart-weather-app) |
+| **Who's Right?** | Zero-dependency 3D dice app using `crypto.getRandomValues` with CI fairness checks | [Repository](https://github.com/MegersaLeliso/Who-is-right-) |
+| **StudyHourglass** | Native Swift/SwiftUI macOS menu bar timer with persistent alerts | [Repository](https://github.com/MegersaLeliso/StudyHourglass) |
+| **Vehicle Rental Web App** | Framework-free JDK `HttpServer` JSON API with rental and revenue reporting | [Repository](https://github.com/MegersaLeliso/vehicle-rental-webapp) |
 
-| Project | What it demonstrates |
-| --- | --- |
-| [Smart Weather](https://github.com/MegersaLeliso/Smart-weather-app) | Node.js/Express/EJS dashboard on the Open-Meteo API with PostgreSQL-backed saved cities, history, and a forecast cache; Three.js weather models made in Blender and a MapLibre 3D city view. [Live demo](https://smart-weather-app-2ktj.onrender.com) (free hosting; the first request after idle can take 30–60 s). |
-| [Who's Right?](https://github.com/MegersaLeliso/Who-is-right-) | Zero-dependency vanilla JS dice game with CSS 3D dice, bias-free `crypto.getRandomValues` rolls, a chi-square fairness check, accessibility support, and unit-tested game logic in CI. [Live demo](https://megersaleliso.github.io/Who-is-right-/) |
-| [StudyHourglass](https://github.com/MegersaLeliso/StudyHourglass) | Native Swift/SwiftUI macOS menu bar app: an always-on-top, resizable countdown pill with a "Time's Up!" alert that keeps going until you respond. |
-| [Vehicle Rental Web App](https://github.com/MegersaLeliso/vehicle-rental-webapp) | Java backend on the JDK's built-in `HttpServer` with a JSON API for fleet, rentals, returns, and revenue reports, plus an HTML/JS dashboard. No frameworks. |
-| [Portfolio](https://github.com/MegersaLeliso/MegersaLeliso.github.io) | Astro + Tailwind CSS static site deployed to GitHub Pages with GitHub Actions, with case studies for each project. |
-
-## Outside of code
-
-I'm Chief Product Officer at Stooping Club, a student-run free online chain store in Addis Ababa, and an apprentice with Vassar's Office of International Services, where I co-organize campus events for the international community. I speak English, Amharic, and Afan Oromo.
-
-**Open to Summer 2027 software engineering internships.**
-
-[Portfolio](https://megersaleliso.github.io) · [Connect with me on LinkedIn](https://www.linkedin.com/in/megersa-leliso-a6a5923b4/)
+## Outside of Code
+- Chief Product Officer, Stooping Club (Addis Ababa)
+- Apprentice, Vassar Office of International Services
+- Languages: English, Amharic, Afan Oromo
